@@ -1,4 +1,5 @@
 const glass = document.querySelector(".magnifying-glass")
+const website = document.querySelector("#website")
 
 let glass_x = 0
 let glass_y = 0
@@ -16,6 +17,12 @@ document.onkeydown = function (event) {
     if(glass_x < 0) glass_x = 0
     if(glass_x > 600) glass_x = 600
 
-    glass.style.top = glass_y + "px"
-    glass.style.left = glass_x + "px"
+    glass.style.top = glass_y - 10 + "px"
+    glass.style.left = glass_x - 10 + "px"
+
+    if (glass_x === website.offsetLeft && glass_y === website.offsetTop){
+        website.classList.add("big")
+    }else{
+        website.classList.remove("big")
+    }
 };
