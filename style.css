@@ -21,6 +21,7 @@ body{
     position: relative;
     width: 708px;
     height: 408px;
+    transition: transform .6s .4s;
 }
 
 .drawer {
@@ -98,4 +99,21 @@ body{
 #song {
     top: 280px;
     left: 560px;
+}
+
+#website-drawer {
+    top: 8px;
+    left: 50%;
+    width: 460px;
+    height: 180px;
+    margin-left: -230px;
+    transition: transform .6s .4s;
+}
+
+.stage.open-website #website-drawer{
+    transform: translateY(-100%);
+}
+
+.stage.open-website {
+    transform: translateY(100px);
 }
