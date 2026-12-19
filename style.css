@@ -117,3 +117,69 @@ body{
 .stage.open-website {
     transform: translateY(100px);
 }
+
+#song-drawer {
+    bottom: 8px;
+    left: 50%;
+    width: 460px;
+    height: 180px;
+    margin-left: -230px;
+    transition: transform .6s .4s;
+}
+
+.stage.open-song #song-drawer{
+    transform: translateY(100%);
+}
+
+.stage.open-song {
+    transform: translateY(-100px);
+}
+
+#drawing-drawer {
+    left: 4px;
+    top: 50%;
+    width: 180px;
+    height: 300px;
+    margin-top: -150px;
+    transition: transform .6s .4s;
+}
+
+.stage.open-drawing #drawing-drawer{
+    transform: translateX(-100%);
+}
+
+.stage.open-drawing {
+    transform: translateX(100px);
+}
+
+#list-drawer {
+    right: 4px;
+    top: 50%;
+    width: 180px;
+    height: 300px;
+    margin-top: -150px;
+    transition: transform .6s .4s;
+}
+
+.stage.open-list #list-drawer{
+    transform: translateX(100%);
+}
+
+.stage.open-list {
+    transform: translateX(-100px);
+}
+
+#map-drawer {
+    left: 50%;
+    top: 50%;
+    width: 420px;
+    height: 300px;
+    margin: -150px 0 0 -210px;
+    transition: transform .6s .4s;
+    transform: scale(0);
+    z-index: 2;
+}
+
+.stage.open-map #map-drawer{
+    transform: scale(1);
+}
